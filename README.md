@@ -6,7 +6,7 @@ A Generative Adversarial Network-Based Intelligent Layout Method for Opening Bea
 # Lib Name-Version
 python                    3.11.13  
 pytorch                   2.5.1   
-numpy                     1.19.2
+numpy                     1.19.2  
 clip                      1.0
 
 # dataset
